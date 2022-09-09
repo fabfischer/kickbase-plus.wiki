@@ -1,6 +1,4 @@
-## FAQs:
-
-### How does bidding on a player with a bid lower than the market value work?
+## How does bidding on a player with a bid lower than the market value work?
 
 A bid with 0.9% lower than the market value is a bet. And nothing more. You can't be sure that Kickbase will accept it.
 
