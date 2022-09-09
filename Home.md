@@ -1,1 +1,1 @@
-Welcome to the kickbase-plus wiki!
+1. [FAQs](https://github.com/fabfischer/kickbase-plus/wiki/FAQs)
